@@ -82,11 +82,11 @@
 
 ### `conceptual` · 概念插画
 
-适合介绍研究动机和抽象概念。参考图以冰山隐喻表达层次，右侧用信息面板补充细节。
+适合介绍研究动机和抽象概念。参考图用四个彩色分区和小图标概览多个概念维度；也可以参考[冰山隐喻例图](https://www.preprints.org/manuscript/202605.2011)的 Figure 2。
 
-[![The Evolving Blueprint Figure 2：冰山隐喻与信息面板](https://www.preprints.org/frontend/picture/ms_xml/manuscript/9ec94ac2e346772e9b25f1c28f860905/preprints-215740-g002.png)](https://www.preprints.org/manuscript/202605.2011)
+[![Large Language Model Agent 综述 Figure 1：概念总览](https://arxiv.org/html/2503.21460v1/fig-overview.png)](https://arxiv.org/html/2503.21460)
 
-来源：Li 等，[The Evolving Blueprint](https://www.preprints.org/manuscript/202605.2011)，Figure 2，预印本原图；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+来源：Luo 等，[Large Language Model Agent: A Survey on Methodology, Applications and Challenges](https://arxiv.org/html/2503.21460)，Figure 1，预印本原图；[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
 调用：`使用 $architecture-diagrams，选择 conceptual 风格，为给定的研究动机设计概念图。`
 

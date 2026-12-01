@@ -16,6 +16,7 @@
 | [Agent Security Bench](https://luckfort.github.io/ASBench/) | 威胁入口与正常系统关系，可参考 `security` | 项目页与 Agent Attack 图的说明已核实；[论文 Figure 1](https://arxiv.org/pdf/2410.02644#page=2) 讨论攻击位置。访问超时，原图视觉未核实，也不能推断该图包含防御流程。 |
 | [VIGIL](https://arxiv.org/html/2601.05755) | 案例对照和安全机制，可参考 `security` | 已查看预印本 v2 Figure 1、2：前者使用上下案例、红绿状态对照；后者用横向浅色大区、虚线子卡和危险输入高亮呈现机制。用户原本所指图号未明确；[ACL 2026 页面](https://aclanthology.org/2026.acl-long.443/)。 |
 | [The Evolving Blueprint Figure 2](https://www.preprints.org/manuscript/202605.2011) | 分层概念插画，可参考 `conceptual` | 已查看 Figure 2(a–c)：左侧蓝色冰山隐喻，右侧图标网格和路线面板，黑底橙字标签、粗黑轮廓。文章是预印本。 |
+| [Large Language Model Agent: A Survey on Methodology, Applications and Challenges Figure 1](https://arxiv.org/html/2503.21460) | 多维概念总览，可参考 `conceptual` | 已查看 Figure 1：四个彩色分区、标题与图标组成概念总览；论文页面标注 CC BY 4.0。 |
 | [SciFigure RAG 画廊](https://scifigure.org/gallery/retrieval-augmented-generation) | 继续寻找论文架构图与可视化参考 | 用户提供的第三方图库入口；具体论文、图号及素材授权需逐条核实。 |
 
 若用户要求模仿某一来源，应询问或查看具体图号/截图，并明确要借鉴布局、配色、信息层次还是其他部分。不得把这些来源中的方法、内容或架构当作用户项目的事实。
