@@ -9,7 +9,8 @@
 | [Energy-efficient intrusion detection with a protocol-aware transformer–spiking hybrid model](https://www.nature.com/articles/s41598-026-37367-4) | 用户描述为横向分阶段流程，可参考 `pipeline` | 论文身份经 [PubMed](https://pubmed.ncbi.nlm.nih.gov/41634304/) 核实；PDF 文本确认 Figure 1 为模型工作流程，原图因访问受限未能可靠目视核验，配色及用户所指图号仍待确认。 |
 | [Enhancing Security in Software Design Patterns and Antipatterns: A Framework for LLM-Based Detection](https://www.mdpi.com/2079-9292/14/3/586) | 系统组件分区，可参考 `system` | 已查看候选 Figure 3：四个浅色大区、白底黑边模块卡片、黑色连线及反馈；用户原本所指图号未明确，不能断定就是此图。 |
 | [Attention Is All You Need Figure 1](https://arxiv.org/html/1706.03762#S3.F1) | 模型内部结构，可参考 `model` | 已查看 Figure 1：左右竖向模块栈、N× 重复外框、浅色运算块及沿边缘绕行的残差箭头；两侧结构不是严格镜像。 |
-| [Cybersecurity Threats and Their Mitigation Approaches Using Machine Learning—A Review](https://www.mdpi.com/2624-800X/2/3/27) | 用户描述为分类与汇聚 | 已查看候选 Figure 2：数据源汇聚到浅蓝分析区域，内有绿色流程、紫色训练和青色部署模块，并有黑线和红色强调路径；实际更接近流程与汇聚，不是纯分类树。用户原本所指图号未明确。 |
+| [Knowledge-Injected Transformer Figure 1](https://www.mdpi.com/2076-3417/16/3/1601) | 模型内部结构，可参考 `model` | 已查看 Figure 1：白底、左右模块栈、浅色模块和细连接线；论文页面标注 CC BY 4.0。 |
+| [Cybersecurity Threats and Their Mitigation Approaches Using Machine Learning—A Review](https://www.mdpi.com/2624-800X/2/3/27) | 分类树和流程汇聚，可参考 `taxonomy` | 已查看 Figure 4：根节点向下分出三色大类及子类，适合分类树；Figure 2 则是流程与汇聚，不是纯分类树。用户原本所指图号未明确。 |
 | [Paper2Agent Figure 1](https://arxiv.org/html/2509.06917#S1.F1) | 问题概览与具体工作流结合，可参考 `overview` | 已查看 Figure 1：上部为概览，下部为工作流；叠放虚线边框表示服务，淡粉、绿、蓝功能条区分内容，下方以小图标和黑色箭头串联处理及反馈。 |
 | [SciReplicate-Bench / Sci-Reproducer Figure 1](https://arxiv.org/html/2504.00255) | 多区域与不同执行环境，可参考 `system` | 已查看 Figure 1：白底左右双列，context、agent、actions 分层，多色细虚线框、线条图标和中央深蓝箭头；并非大面积浅色背景。 |
 | [Agent Security Bench](https://luckfort.github.io/ASBench/) | 威胁入口与正常系统关系，可参考 `security` | 项目页与 Agent Attack 图的说明已核实；[论文 Figure 1](https://arxiv.org/pdf/2410.02644#page=2) 讨论攻击位置。访问超时，原图视觉未核实，也不能推断该图包含防御流程。 |
