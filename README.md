@@ -1,10 +1,11 @@
 # yf-Spellbook
 
-个人 Agent Skill 仓库。每个 `skills/<name>/` 尽量自包含，可单独取得和安装；内容按需加载。当前第一个能力是科研架构图设计。
+个人 Agent Skill 仓库。每个 `skills/<name>/` 尽量自包含，可单独取得和安装；内容按需加载。
 
 | Skill | 用途 | 入口 |
 | --- | --- | --- |
 | `architecture-diagrams` | 设计、绘制或重绘系统架构、科研方法和 Agent 流程图；选择或组合视觉风格 | [使用说明](skills/architecture-diagrams/README.md) · [SKILL.md](skills/architecture-diagrams/SKILL.md) |
+| `experiment-charts` | 根据真实实验数据绘制柱状图、堆叠条形图、散点图、热力图和雷达图 | [使用说明](skills/experiment-charts/README.md) · [SKILL.md](skills/experiment-charts/SKILL.md) |
 
 ## 用法
 
@@ -25,17 +26,18 @@
 
 ## 安装与更新
 
-把整个 `skills/architecture-diagrams/` 文件夹复制到所用 Agent 的 Skill 发现目录，不要只复制 `SKILL.md`。例如，Codex 项目级目录可以使用目标项目内的 `.agents/skills/`；用户级目录与具体环境配置有关。安装后按该 Agent 的要求开始新会话或新一轮对话。不同 Agent 的发现目录、权限和生效时机请以其文档为准。
+把需要的 `skills/<skill-name>/` 文件夹完整复制到所用 Agent 的 Skill 发现目录，不要只复制 `SKILL.md`。例如，Codex 项目级目录可以使用目标项目内的 `.agents/skills/`；用户级目录与具体环境配置有关。安装后按该 Agent 的要求开始新会话或新一轮对话。不同 Agent 的发现目录、权限和生效时机请以其文档为准。
 
 例如，在本仓库根目录打开 PowerShell，将目标路径替换为已有项目目录后执行：
 
 ```powershell
-$skillSource = Join-Path (Get-Location) 'skills\architecture-diagrams'
+$skillName = 'experiment-charts' # 或 architecture-diagrams
+$skillSource = Join-Path (Get-Location) "skills\$skillName"
 $targetProject = 'D:\path\to\your-project'
 if (-not (Test-Path -LiteralPath $skillSource -PathType Container)) { throw '请在本仓库根目录运行。' }
 if (-not (Test-Path -LiteralPath $targetProject -PathType Container)) { throw '目标项目不存在。' }
 $skillParent = Join-Path $targetProject '.agents\skills'
-$skillTarget = Join-Path $skillParent 'architecture-diagrams'
+$skillTarget = Join-Path $skillParent $skillName
 if (Test-Path -LiteralPath $skillTarget) { throw '目标 Skill 已存在；请先检查其中的本地修改。' }
 New-Item -ItemType Directory -Path $skillParent -Force | Out-Null
 Copy-Item -LiteralPath $skillSource -Destination $skillParent -Recurse
@@ -49,7 +51,9 @@ Copy-Item -LiteralPath $skillSource -Destination $skillParent -Recurse
 
 ```text
 skills/architecture-diagrams/   # 自包含的能力与按需参考资料
+skills/experiment-charts/       # 统计图能力与按需参考资料
 evals/architecture-diagrams/    # 面向维护者的真实场景检查
+evals/experiment-charts/        # 统计口径与画图场景检查
 ```
 
 持续根据实际使用补充风格；只有共享资源及安装依赖确实出现后再抽取公共目录。
