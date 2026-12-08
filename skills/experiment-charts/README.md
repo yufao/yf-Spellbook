@@ -97,7 +97,7 @@
 
 ### 效果—成本散点图
 
-![成本与准确率的 Pareto 散点图](https://agents.cs.princeton.edu/images/pareto-humaneval.png)
+![成本与准确率的 Pareto 散点图](https://arxiv.org/html/2407.01502v1/pareto-humaneval.png)
 
 参考：[AI Agents That Matter](https://arxiv.org/html/2407.01502)。图中以不同符号和标签显示方法，虚线用于呈现该研究中的前沿；新实验应根据真实数据和指标方向重新计算。
 
@@ -117,7 +117,7 @@
 
 ### 热力图与雷达图
 
-![消融实验热力图](https://www.mdpi.com/sensors/sensors-25-06959/article_deploy/html/images/sensors-25-06959-g008-550.jpg)
+![消融实验热力图](https://mdpi-res.com/sensors/sensors-25-06959/article_deploy/html/images/sensors-25-06959-g008-550.jpg)
 
 参考：[Sensors 论文 Figure 8](https://www.mdpi.com/1424-8220/25/22/6959)。注意原图底部标签拥挤，生成新图时要按最终尺寸检查。
 
